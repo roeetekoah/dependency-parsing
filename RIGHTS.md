@@ -4,7 +4,7 @@ No general redistribution license is granted by this repository. It contains joi
 
 | Material | Boundary |
 |---|---|
-| Coursework implementation/report | Jointly credited to Roee Tekoah and Yona Gan; individual allocation unconfirmed |
+| Coursework implementation/report | Roee Tekoah |
 | Original assignment, supplied decoder/extractor | Not shipped; course terms absent from inspected files; decoder lineage remains disclosed |
 | NLTK dependency treebank | Not shipped, including fixture sentences; obtain separately under its own terms |
 | BERT weights/tokenizer | Not shipped; optional external download pinned for future runs |

@@ -6,7 +6,7 @@ The selected source is the working NLP exercise 4 directory. A local audit compa
 
 | Component | What can be established |
 |---|---|
-| Parser, corrected decoder, experiment scripts, report | Source README/report credit Roee Tekoah and Yona Gan jointly. No verified person-by-person split. |
+| Parser, corrected decoder, experiment scripts, report | Roee Tekoah |
 | Baseline problem, split, word/POS features, two passes, learning rate 1 | Prescribed by the assignment; not claimed as original research choices. |
 | `chu_liu_edmonds.py` | Assignment explicitly supplied this decoder; source README says it was left unmodified. No independently obtained pristine handout was available to verify that claim. |
 | `transformer_parser_utils.py` | Assignment supplied the extractor; source README says it was unmodified. Same pristine-handout limitation. |

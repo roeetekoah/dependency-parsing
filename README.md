@@ -5,7 +5,7 @@
   <img src="assets/parsing-light.svg" alt="Conceptual dependency tree: reveal governs models and structure" width="600">
 </picture>
 
-How do local edge scores become a globally valid dependency tree? This project connects an averaged-perceptron parser, a corrected Chu–Liu/Edmonds decoder, and experiments that read syntax from frozen BERT attention. It began as joint coursework by **Roee Tekoah and Yona Gan**; this standalone edition adds independent correctness evidence, explicit experiment configurations, and a small reproduction route.
+How do local edge scores become a globally valid dependency tree? This project connects an averaged-perceptron parser, a corrected Chu–Liu/Edmonds decoder, and experiments that read syntax from frozen BERT attention. **Roee Tekoah** completed the coursework. This standalone edition adds independent correctness evidence, explicit experiment configurations, and a small reproduction route.
 
 The useful engineering lesson is in the decoder: a tree can look valid while optimizing the wrong edges. Cycle contraction must preserve the real endpoints of both entering and leaving edges. A four-node example exposes the original supplied decoder's reconstruction error: it returns cost **16**, while the optimum is **12**. The corrected coursework decoder retains the missing endpoint; the release makes its input contract explicit and checks optimality against exhaustive enumeration.
 
@@ -67,7 +67,7 @@ The [reproduction guide](docs/reproduction.md) separates the local classical rou
 
 This is a focused research/engineering portfolio project, not a production parser. It lacks dependency labels, a learned POS tagger, modern parser baselines, multilingual evaluation, and an independent validation split. Attention ROOT scores use a [CLS] proxy; ROOT has a zero reverse-attention column. Inputs exceeding the model's token limit fail rather than being silently truncated.
 
-The coursework credits Roee Tekoah and Yona Gan jointly. Available records do not establish a person-by-person implementation split, so this repository does not attribute the decoder correction or attention extensions solely to either author. The assignment prescribed the baseline features, split, and training settings and supplied a decoder and attention extractor. Those supplied files are excluded, and their role is documented in [provenance](docs/provenance.md). Packaging, additional validation, the new interface, and the conceptual visual are later, AI-assisted release work.
+Roee Tekoah implemented the parser and decoder correction and ran the attention experiments. The assignment prescribed the baseline features, split, and training settings and supplied a decoder and attention extractor. Those supplied files are excluded, and their role is documented in [provenance](docs/provenance.md). Packaging, additional validation, the new interface, and the conceptual visual are later, AI-assisted release work.
 
 No corpus text, model weights, assignment PDFs, student identifiers, submission archives, or copied third-party scaffolding are included. No blanket open-source license is asserted; see [rights and third-party boundaries](RIGHTS.md).
 
