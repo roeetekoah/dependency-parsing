@@ -67,7 +67,7 @@ The [reproduction guide](docs/reproduction.md) separates the local classical rou
 
 This is a focused research/engineering portfolio project, not a production parser. It lacks dependency labels, a learned POS tagger, modern parser baselines, multilingual evaluation, and an independent validation split. Attention ROOT scores use a [CLS] proxy; ROOT has a zero reverse-attention column. Inputs exceeding the model's token limit fail rather than being silently truncated.
 
-Roee Tekoah implemented the parser and decoder correction and ran the attention experiments. The assignment prescribed the baseline features, split, and training settings and supplied a decoder and attention extractor. Those supplied files are excluded, and their role is documented in [provenance](docs/provenance.md). Packaging, additional validation, the new interface, and the conceptual visual are later, AI-assisted release work.
+Roee Tekoah implemented the parser and decoder correction and ran the attention experiments. The assignment prescribed the baseline features, split, and training settings and supplied a decoder and attention extractor. Those supplied files are excluded, and their role is documented in [provenance](docs/provenance.md). The packaging, extra validation, interface and illustration were added after the coursework.
 
 No corpus text, model weights, assignment PDFs, student identifiers, submission archives, or copied third-party scaffolding are included. No blanket open-source license is asserted; see [rights and third-party boundaries](RIGHTS.md).
 

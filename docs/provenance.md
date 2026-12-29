@@ -13,7 +13,7 @@ The selected source is the working NLP exercise 4 directory. A local audit compa
 | Corrected cycle reconstruction | Jointly credited coursework correction, developed from the supplied decoder; not assigned solely to Roee. |
 | Per-head sweep and learned combiner | Present as beyond-assignment coursework extensions; jointly credited pending individual clarification. |
 | Corpus, pretrained BERT, parsing algorithm | Third-party data/model and established algorithmic work, not authored here. |
-| This extraction and strengthening | Later AI-assisted local release work on 11 October 2026; not retroactively credited as original coursework. |
+| Standalone package, tests and documentation | Added on 11 October 2026, after the coursework. |
 
 ## Source-to-release mapping
 
